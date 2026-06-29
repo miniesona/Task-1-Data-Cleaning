@@ -1,1 +1,2 @@
 # Task-1-Data-Cleaning
+For this task, I cleaned and prepared the vehicle sales data using Microsoft excel. I applied filters to Identify and check blank values, and checked there were no missing values requiring correction. I used the REMOVE DUPLICATES feature to identify and eliminate duplicate entries, ensuring that each record in the dataset was unique. I also formatted the dataset into an excel table to improve readability. I, then, deleted some of the data to resize the file size. 
